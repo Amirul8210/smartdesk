@@ -1,0 +1,301 @@
+text,category,priority
+I was charged twice for my monthly plan,billing,high
+My card payment failed but money was deducted,billing,high
+Someone made an unauthorized charge on my account,billing,high
+I need an urgent refund for a wrong payment,billing,high
+Payment deducted yet my subscription is still blocked,billing,high
+We were billed for 50 seats instead of 5 and our card is maxed out,billing,high
+Duplicate wire transfer went through this morning please reverse one immediately,billing,high
+My corporate card was charged $900 after we downgraded last week,billing,high
+Auto-renewal pulled funds from a closed bank account and triggered an overdraft,billing,high
+Fraudulent transaction appeared on our workspace statement an hour ago,billing,high
+Our annual renewal failed and the billing portal locked our team out right before a client demo,billing,high
+I see three pending charges from SmartDesk on my debit card today,billing,high
+The system charged us full price despite an active 100 percent nonprofit grant,billing,high
+Urgent: wrong currency conversion overcharged us by nearly four hundred dollars,billing,high
+My trial ended early and billed my personal card without any notice,billing,high
+A cancelled sandbox workspace just billed our production credit card,billing,high
+Payment processor debited my account twice during checkout timeout,billing,high
+Our enterprise invoice was paid by ACH but service was suspended for nonpayment,billing,high
+I accidentally upgraded to the highest tier and need the charge voided today,billing,high
+Chargeback alert: an unknown user attached our company card to another org,billing,high
+The checkout page froze so I clicked pay again and got billed twice,billing,high
+My bank flagged a suspicious recurring charge from your service this morning,billing,high
+We paid the renewal invoice yesterday yet our account says past due and read-only,billing,high
+Refund promised five days ago still has not arrived and rent is due tomorrow,billing,high
+Billing glitch charged every single team member individually instead of one org bill,billing,high
+The invoice shows the wrong amount,billing,medium
+My discount code was not applied to the bill,billing,medium
+I cancelled but was billed again this month,billing,medium
+Please refund the unused part of my subscription,billing,medium
+The VAT on my receipt looks incorrect,billing,medium
+Our company address changed and needs to be updated on future invoices,billing,medium
+Can we switch from monthly billing to annual invoicing with a PO number,billing,medium
+The promo credit from the referral program did not reduce this month's total,billing,medium
+We removed three inactive users mid-cycle and expected a prorated credit,billing,medium
+My credit card expires next week and the portal gives an error when I save the new one,billing,medium
+Please add our EU tax ID number to last month's PDF receipt,billing,medium
+Why did our subscription price increase by ten dollars this cycle,billing,medium
+I need a breakdown of the overage fees listed on invoice 4821,billing,medium
+Our finance department needs W-9 and vendor onboarding forms signed,billing,medium
+Apple Pay failed at renewal and now the account is in grace period,billing,medium
+We switched plans mid-month and got two separate partial invoices that look confusing,billing,medium
+Can you resend the March and April receipts to our accounts payable alias,billing,medium
+The student discount verification succeeded but the checkout still shows standard pricing,billing,medium
+Our bank requires 3D Secure and your payment form does not prompt for it,billing,medium
+I want to pause our subscription for two months while our project is on hold,billing,medium
+Prorated upgrade fee seems higher than the difference between Starter and Pro,billing,medium
+We need split billing across two departments under the same parent organization,billing,medium
+My prepaid debit card was declined even though the balance covers the renewal,billing,medium
+The currency switcher on the pricing page shows EUR but checkout billed USD,billing,medium
+Please waive the late fee since our ACH transfer was delayed by a bank holiday,billing,medium
+How can I download last month's invoice,billing,low
+Can I change the billing email address,billing,low
+What payment methods do you accept,billing,low
+When is my next billing date,billing,low
+Is there a yearly pricing discount,billing,low
+Where do I view all past receipts in my account settings,billing,low
+Do you support SEPA direct debit for European customers,billing,low
+Can I receive PDF invoices automatically by email every month,billing,low
+How do refunds show up on a credit card statement,billing,low
+Is there a nonprofit or educational pricing tier available,billing,low
+What happens to my data if I downgrade to the free plan,billing,low
+Can we pay for a full year upfront via bank wire,billing,low
+Where can I find your company's registered billing address for our records,billing,low
+Do prices on the website include sales tax or is it added at checkout,billing,low
+How many days is the grace period after a failed renewal attempt,billing,low
+Can I store two backup payment methods on file,billing,low
+Where do I enter a coupon code after my account is already active,billing,low
+Do you offer volume discounts for teams larger than one hundred users,billing,low
+Can I change my billing cycle from the 1st of the month to the 15th,billing,low
+What is the descriptor name that appears on bank statements,billing,low
+Is there a fee for paying in British pounds instead of US dollars,billing,low
+How do I export a CSV summary of all charges from last year,billing,low
+Can a second admin also view and manage billing details,billing,low
+Do unused add-on credits roll over to the next billing period,billing,low
+Where do I cancel auto-renewal before my trial ends,billing,low
+The whole website is down and nobody can work,technical,high
+The app crashes every time we open it,technical,high
+All our data disappeared after the update,technical,high
+Server error 500 blocks every order,technical,high
+The production system stopped responding,technical,high
+API requests are timing out with 504 gateway errors across all regions,technical,high
+Database migration failed halfway and the dashboard throws a blank white screen,technical,high
+Real-time webhooks stopped firing two hours ago and orders are stuck in queue,technical,high
+Mobile app freezes on the splash screen immediately after the latest iOS release,technical,high
+Critical SSL certificate expired on our custom domain and browsers block access,technical,high
+Every file download returns a corrupted zero-byte archive right now,technical,high
+Background sync is overwriting newer records with stale versions from yesterday,technical,high
+Authentication endpoint returns 502 bad gateway for all external integrations,technical,high
+Desktop client crashes with a segmentation fault whenever a project loads,technical,high
+Live collaboration cursors froze and none of our edits are saving to the cloud,technical,high
+Memory usage spikes to 100 percent within minutes and kills the worker container,technical,high
+Production webhook signatures started failing verification without any key rotation,technical,high
+Customers see another tenant's cached dashboard after the CDN purge,technical,high
+Automated backups have been failing silently for three days and disk is full,technical,high
+Payment checkout widget throws an uncaught TypeError and blocks all purchases,technical,high
+Search index is completely unreachable so no tickets or contacts load,technical,high
+Inbound email parsing crashed and incoming customer messages are bouncing,technical,high
+Two-way calendar sync deleted all upcoming appointments from our team schedule,technical,high
+CPU load on the reporting cluster hit 100 percent and locked the UI for everyone,technical,high
+The web socket server keeps disconnecting every five seconds in production,technical,high
+File upload fails with an error message,technical,medium
+Search results are very slow today,technical,medium
+Notifications are not arriving on my phone,technical,medium
+The export button does nothing when clicked,technical,medium
+A report page shows broken charts,technical,medium
+CSV import skips rows that contain accented characters like é or ü,technical,medium
+Keyboard shortcuts stop working after switching between browser tabs,technical,medium
+Uploaded PNG images appear rotated ninety degrees in the preview pane,technical,medium
+Filter by date range resets itself whenever I paginate to page two,technical,medium
+Email notifications arrive four hours late even though push alerts are instant,technical,medium
+The rich text editor strips out bullet lists when pasting from Word,technical,medium
+Safari freezes briefly when scrolling through tables with more than 200 rows,technical,medium
+Webhook retry backoff seems to stop after one attempt instead of five,technical,medium
+PDF exports cut off the rightmost column on wide summary tables,technical,medium
+Slack integration posts duplicate alerts whenever a ticket is edited quickly,technical,medium
+Audio notifications play twice in Firefox when two tabs are open,technical,medium
+Dragging cards in the Kanban board sometimes drops them back in the old column,technical,medium
+Timezone offset displays UTC instead of local time in the activity log,technical,medium
+Autocomplete dropdown stays open after pressing Escape,technical,medium
+Dark theme contrast makes disabled buttons almost invisible on Windows,technical,medium
+API pagination cursor returns the same last item at the start of the next page,technical,medium
+Thumbnail generation fails for WebP attachments larger than 2 MB,technical,medium
+The mobile sidebar menu refuses to close after selecting a filter,technical,medium
+Saved views occasionally lose their custom sort order after a page refresh,technical,medium
+Spellcheck underlines technical terms inside code blocks in the comment box,technical,medium
+There is a small typo on the settings screen,technical,low
+The dark mode colors look slightly odd,technical,low
+How do I clear the app cache,technical,low
+Which browsers does the software support,technical,low
+An icon is misaligned on the profile page,technical,low
+Is there a keyboard shortcut cheat sheet available inside the app,technical,low
+The tooltip on the archive button is slightly clipped on smaller laptops,technical,low
+Can I disable sound effects for incoming chat notifications,technical,low
+Where can I find the current API rate limit headers in the documentation,technical,low
+Does the desktop app support Apple Silicon natively or via Rosetta,technical,low
+A label in the German translation overflows its button border by a few pixels,technical,low
+How do I test webhook payloads locally using your CLI tool,technical,low
+Is there a public status page I can subscribe to for maintenance notices,technical,low
+The footer copyright year still says last year on the login page,technical,low
+Can I customize the default landing page after signing in,technical,low
+Does your REST API support gzip compression on large GET responses,technical,low
+Why does the loading spinner wobble slightly on high-DPI displays,technical,low
+How do I enable verbose debug logging in the Windows desktop client,technical,low
+Is there a sandbox environment for testing new API integrations,technical,low
+The placeholder text in the search bar is a bit faint on bright monitors,technical,low
+Can I export my personal settings as a JSON file,technical,low
+What TLS versions are supported by your public endpoints,technical,low
+Does the mobile app support offline draft saving while on a flight,technical,low
+Where can I view the changelog for recent minor UI updates,technical,low
+Is there an RSS feed for developer API deprecation announcements,technical,low
+My account was hacked and the password changed,account,high
+I am locked out and cannot log in before a deadline,account,high
+Someone else is accessing my account right now,account,high
+Admin lost access and the team cannot sign in,account,high
+Suspicious login from another country on my account,account,high
+Our SSO SAML configuration broke and 200 employees are locked out this morning,account,high
+The only organization owner left the company and nobody has admin privileges,account,high
+An unauthorized API key was created on our workspace ten minutes ago,account,high
+My 2FA authenticator phone was stolen and I lost my backup recovery codes,account,high
+All user accounts in our tenant were unexpectedly deactivated overnight,account,high
+I received an email saying my primary account email was changed without my consent,account,high
+Brute force login alerts keep firing and now our shared service account is frozen,account,high
+A former contractor still has active OAuth access despite being removed from the team,account,high
+Our SCIM provisioning wiped out role assignments for thirty staff members,account,high
+I cannot approve an urgent production deploy because my admin role vanished,account,high
+Someone deleted our main workspace project right after an unrecognized sign-in,account,high
+Account recovery link says expired immediately when I click it,account,high
+Company domain verification failed and revoked access for all workspace members,account,high
+I accidentally revoked my own admin permissions and now nobody can manage users,account,high
+Emergency: phishing link compromised a team member's credentials please kill all sessions,account,high
+Login fails with invalid tenant ID for every user in our organization,account,high
+MFA enforcement locked out our automated CI bot and blocked releases,account,high
+Account suspension notice arrived by mistake and disabled our live workspace,account,high
+I lost my hardware security key and cannot access our production billing or settings,account,high
+Active sessions page shows an unknown Linux device connected from overseas,account,high
+Password reset email never arrives,account,medium
+Two factor code is rejected when I sign in,account,medium
+I cannot update my phone number in my profile,account,medium
+My new team member did not get an invite,account,medium
+My user role permissions are wrong,account,medium
+Google Sign-In keeps looping back to the login screen without showing an error,account,medium
+I changed my email address but notifications still go to the old inbox,account,medium
+How do I transfer workspace ownership to another manager on my team,account,medium
+Pending invitation expired before my colleague could accept it,account,medium
+Audit log shows permission changes I do not recognize from yesterday,account,medium
+Can we enforce single sign-on for standard users while keeping password login for guests,account,medium
+My profile avatar fails to upload even though it is under 1 MB,account,medium
+I cannot link my GitHub account because it says it is already tied to another profile,account,medium
+Session timeout logs me out every fifteen minutes even when I am actively typing,account,medium
+One of our agents cannot see assigned tickets after their role was updated,account,medium
+Email verification banner keeps appearing even after I clicked the confirmation link,account,medium
+We need to merge two duplicate user accounts created under different email aliases,account,medium
+Adding a new user returns an error saying seat limit reached when we have free seats,account,medium
+My API personal access token stopped working two weeks before its expiry date,account,medium
+Cannot disable SMS two-factor authentication after switching to an authenticator app,account,medium
+Workspace name change did not update the login URL slug for our team,account,medium
+A guest user was granted edit access instead of read-only access,account,medium
+Password manager autofill triggers validation error on the signup form,account,medium
+Resending the team invite link generates a 404 page when clicked,account,medium
+I cannot remove an old recovery email address from my security settings,account,medium
+How do I change my display name,account,low
+Can I update my profile picture,account,low
+How can I delete an old unused account,account,low
+Can I change the language of my profile,account,low
+Where do I find my username,account,low
+How do I enable dark mode for my user profile,account,low
+Where can I download a copy of my personal account data,account,low
+Can I set my preferred date format to DD/MM/YYYY,account,low
+How do I connect my Slack profile for status syncing,account,low
+Where do I view a list of my currently active login sessions,account,low
+Can I add my job title and department to my user card,account,low
+How do I turn off weekly digest emails in notification preferences,account,low
+Is it possible to use a custom email alias for login,account,low
+Where do I generate new backup codes for two-factor authentication,account,low
+Can I change my default timezone in account settings,account,low
+How do I leave a workspace I no longer collaborate with,account,low
+Where can I see which third-party apps have OAuth access to my profile,account,low
+What are the password complexity requirements for new accounts,account,low
+Can I rename my personal workspace without affecting shared links,account,low
+How do I mute email alerts while I am on vacation,account,low
+Where is the option to sign out of all other browsers,account,low
+Can I link both Microsoft and Google logins to the same user account,account,low
+How do I check when my account was originally created,account,low
+Is there a way to hide my email address from other workspace members,account,low
+Where do I update my pronouns on my team profile,account,low
+We have a legal complaint that needs a response today,general,high
+Our contract expires tonight and nobody has replied,general,high
+Private customer information was sent to the wrong person,general,high
+"This is an emergency, please call our manager now",general,high
+A safety problem at your office needs immediate action,general,high
+A journalist is publishing a story in two hours and requested an official comment,general,high
+We discovered a potential GDPR data breach involving exported customer records,general,high
+Regulatory auditors arrive tomorrow morning and we urgently need your SOC 2 report,general,high
+Our legal counsel needs an immediate takedown of defamatory content hosted on a workspace,general,high
+A subpoena was served to our office regarding records stored in your platform,general,high
+Critical SLA breach occurred during our launch event and our VP demands a call today,general,high
+Confidential NDA documents were accidentally made public via a misconfigured share link,general,high
+We must sign the Data Processing Addendum today or our procurement team blocks launch,general,high
+An accessibility compliance deadline is tomorrow and we need a VPAT statement urgently,general,high
+Senior executive is threatening to cancel our six-figure contract unless someone calls within the hour,general,high
+Emergency escalation: a minor's personal data was uploaded without parental consent,general,high
+Government compliance officer requires immediate confirmation of data residency in Frankfurt,general,high
+Our insurance underwriter needs proof of cyber liability coverage before 5 PM today,general,high
+A partner company violated our trademark on your public directory and needs urgent review,general,high
+Healthcare client requires an immediate Business Associate Agreement review before go-live,general,high
+Press inquiry regarding yesterday's service incident needs an executive statement right away,general,high
+Board meeting is in three hours and we still do not have the signed enterprise addendum,general,high
+Urgent whistleblowing report was submitted and needs direct handling by your compliance lead,general,high
+Customer threatened legal action over an unaddressed privacy deletion request from last month,general,high
+Time-sensitive procurement contract requires wet signature before midnight,general,high
+I have been waiting a week for any reply,general,medium
+The training session was not scheduled as promised,general,medium
+I want to complain about the support experience,general,medium
+We need a quotation for more team members this week,general,medium
+The delivered documentation is missing sections,general,medium
+Our dedicated account manager has not responded to three follow-up emails,general,medium
+We requested a product roadmap briefing for next Tuesday and heard nothing back,general,medium
+Can someone review our onboarding checklist before our team rollout next Monday,general,medium
+The previous support agent closed my ticket without actually answering my question,general,medium
+We need a formal security questionnaire filled out for our annual vendor review,general,medium
+Our renewal quote still includes an add-on we asked to remove last month,general,medium
+Could you arrange a live demo for our marketing directors sometime this week,general,medium
+The webinar recording link you sent yesterday leads to a private video,general,medium
+We would like to discuss a custom SLA tier for our upcoming seasonal traffic spike,general,medium
+Your documentation on data retention conflicts with what sales told us,general,medium
+We need written confirmation of ISO 27001 certification for an upcoming audit,general,medium
+Our team is unhappy with the recent removal of the legacy export workflow,general,medium
+Can we schedule a quarterly business review call for next week,general,medium
+The partner portal application we submitted ten days ago is still pending review,general,medium
+We need an updated master services agreement reflecting our company name change,general,medium
+Please escalate my feedback about slow response times to a support supervisor,general,medium
+Our procurement team needs a custom quote for 75 seats with quarterly billing,general,medium
+The migration guide skips the step for importing historical comments,general,medium
+We are evaluating competitors and would like to speak with a solutions architect,general,medium
+Can you provide a reference customer in the healthcare industry for our committee,general,medium
+What are your office hours,general,low
+I would like to suggest a new feature,general,low
+Do you offer a student program,general,low
+Thank you for the great service,general,low
+Where can I read your privacy policy,general,low
+Do you have an affiliate or referral partner program,general,low
+Where is your company headquarters located,general,low
+Can I subscribe to your product newsletter for release highlights,general,low
+Are you hiring for remote customer success roles right now,general,low
+Where can I find your terms of service and acceptable use policy,general,low
+Do you publish a yearly sustainability or impact report,general,low
+Is there a community forum where users share templates and tips,general,low
+Who should we contact about co-marketing or a joint case study,general,low
+Do you offer live onboarding webinars for new teams,general,low
+Where can I submit feedback about the new pricing page design,general,low
+Are your customer support agents available on weekends and holidays,general,low
+Can I request SmartDesk stickers or swag for our local meetup,general,low
+Do you have a public roadmap where I can upvote feature requests,general,low
+Where can I find official brand logos and press kit assets,general,low
+Is there a certification course for workspace administrators,general,low
+Do you support any open-source projects with free team licenses,general,low
+What languages does your customer support team speak,general,low
+How do I opt out of marketing surveys while keeping product emails,general,low
+Where can I leave a review or testimonial for your team,general,low
+Do you attend any upcoming SaaS conferences in Europe this year,general,low
