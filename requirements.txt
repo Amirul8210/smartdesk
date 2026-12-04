@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy>=2.0
+psycopg[binary]
+pydantic[email]
+pyjwt
+python-multipart
+scikit-learn
+joblib
+httpx
+requests
+pytest
+python-dotenv
