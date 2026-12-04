@@ -17,7 +17,12 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="SmartDesk API", version="1.0.0", lifespan=lifespan)
+app = FastAPI(
+    title="SmartDesk API",
+    version="1.0.0",
+    lifespan=lifespan,
+    telemetry={"tracing": False, "metrics": False, "logs": False},
+)
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 app.include_router(auth.router)
 app.include_router(tickets.router)
