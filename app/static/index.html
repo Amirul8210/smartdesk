@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartDesk Support</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>SmartDesk</span>
+    </div>
+    <nav id="nav-links" class="nav-links hidden">
+      <button type="button" class="nav-btn" data-page="customer">My Tickets</button>
+      <button type="button" class="nav-btn agent-only hidden" data-page="agent">Agent Queue</button>
+      <button type="button" class="nav-btn agent-only hidden" data-page="dashboard">Dashboard</button>
+    </nav>
+    <div id="user-bar" class="user-bar hidden">
+      <span id="user-badge" class="user-badge"></span>
+      <button type="button" id="logout-btn" class="btn btn-secondary btn-sm">Log out</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="alert-box" class="alert hidden" role="alert"></div>
+
+    <!-- Page 1: Register and Login -->
+    <section id="page-auth" class="page">
+      <div class="auth-grid">
+        <div class="card">
+          <h2>Sign in</h2>
+          <p class="muted">Access your support tickets or agent workspace.</p>
+          <form id="login-form" class="stack">
+            <label>
+              Email
+              <input type="email" id="login-email" required autocomplete="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              Password
+              <input type="password" id="login-password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters" />
+            </label>
+            <button type="submit" class="btn btn-primary">Sign in</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2>Create account</h2>
+          <p class="muted">New customers can register here.</p>
+          <form id="register-form" class="stack">
+            <label>
+              Email
+              <input type="email" id="reg-email" required autocomplete="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              Password
+              <input type="password" id="reg-password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters" />
+            </label>
+            <button type="submit" class="btn btn-secondary">Register</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 2: Customer View -->
+    <section id="page-customer" class="page hidden">
+      <div class="split-layout">
+        <div class="card">
+          <h2>New Support Ticket</h2>
+          <form id="create-ticket-form" class="stack">
+            <label>
+              Title
+              <input type="text" id="ticket-title" required minlength="3" maxlength="200" placeholder="Short summary of your issue" />
+            </label>
+            <label>
+              Description
+              <textarea id="ticket-desc" required minlength="10" maxlength="5000" rows="4" placeholder="Describe what happened and any steps to reproduce"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Submit Ticket</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>My Tickets</h2>
+            <button type="button" id="refresh-customer-btn" class="btn btn-secondary btn-sm">Refresh</button>
+          </div>
+          <div id="customer-ticket-list" class="ticket-list"></div>
+        </div>
+      </div>
+
+      <div id="customer-detail-card" class="card hidden">
+        <div class="card-header">
+          <div>
+            <h3 id="cust-detail-title"></h3>
+            <div id="cust-detail-meta" class="meta-row"></div>
+          </div>
+          <button type="button" id="close-cust-detail" class="btn btn-secondary btn-sm">Close</button>
+        </div>
+        <p id="cust-detail-desc" class="ticket-body"></p>
+        <h4>Comments</h4>
+        <div id="cust-comments" class="comments-list"></div>
+        <form id="cust-comment-form" class="stack">
+          <label>
+            Add a comment
+            <textarea id="cust-comment-body" required rows="2" maxlength="5000" placeholder="Write a reply..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-sm">Post Comment</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Page 3: Agent Queue -->
+    <section id="page-agent" class="page hidden">
+      <div class="card">
+        <div class="card-header">
+          <h2>All Tickets</h2>
+          <button type="button" id="refresh-agent-btn" class="btn btn-secondary btn-sm">Refresh</button>
+        </div>
+        <form id="agent-filter-form" class="filter-bar">
+          <input type="text" id="filter-search" placeholder="Search title or description..." />
+          <select id="filter-status">
+            <option value="">All statuses</option>
+            <option value="open">open</option>
+            <option value="in_progress">in_progress</option>
+            <option value="resolved">resolved</option>
+            <option value="closed">closed</option>
+          </select>
+          <select id="filter-priority">
+            <option value="">All priorities</option>
+            <option value="high">high</option>
+            <option value="medium">medium</option>
+            <option value="low">low</option>
+          </select>
+          <button type="submit" class="btn btn-primary btn-sm">Filter</button>
+          <button type="button" id="clear-filter-btn" class="btn btn-secondary btn-sm">Clear</button>
+        </form>
+        <div id="agent-ticket-list" class="ticket-list"></div>
+      </div>
+
+      <div id="agent-detail-card" class="card hidden">
+        <div class="card-header">
+          <div>
+            <h3 id="agent-detail-title"></h3>
+            <div id="agent-detail-meta" class="meta-row"></div>
+          </div>
+          <button type="button" id="close-agent-detail" class="btn btn-secondary btn-sm">Close</button>
+        </div>
+        <p id="agent-detail-desc" class="ticket-body"></p>
+
+        <form id="agent-update-form" class="inline-controls">
+          <label>
+            Status
+            <select id="agent-status-select">
+              <option value="open">open</option>
+              <option value="in_progress">in_progress</option>
+              <option value="resolved">resolved</option>
+              <option value="closed">closed</option>
+            </select>
+          </label>
+          <label>
+            Priority
+            <select id="agent-priority-select">
+              <option value="low">low</option>
+              <option value="medium">medium</option>
+              <option value="high">high</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary btn-sm">Save Changes</button>
+        </form>
+
+        <div class="agent-tools-grid">
+          <div class="subpanel">
+            <h4>Similar Solved Tickets</h4>
+            <div id="similar-list" class="similar-list"></div>
+          </div>
+
+          <div class="subpanel">
+            <div class="card-header">
+              <h4>Reply Draft</h4>
+              <button type="button" id="generate-draft-btn" class="btn btn-secondary btn-sm">Generate Draft</button>
+            </div>
+            <p id="draft-source-label" class="muted small"></p>
+            <form id="agent-reply-form" class="stack">
+              <textarea id="agent-draft-text" rows="4" required maxlength="5000" placeholder="Generate a draft or write a reply..."></textarea>
+              <button type="submit" class="btn btn-primary btn-sm">Post Reply</button>
+            </form>
+          </div>
+        </div>
+
+        <h4>Comments</h4>
+        <div id="agent-comments" class="comments-list"></div>
+      </div>
+    </section>
+
+    <!-- Page 4: Agent Dashboard -->
+    <section id="page-dashboard" class="page hidden">
+      <div class="card-header">
+        <h2>Agent Dashboard</h2>
+        <button type="button" id="refresh-dashboard-btn" class="btn btn-secondary btn-sm">Refresh</button>
+      </div>
+      <div class="kpi-grid">
+        <div class="card kpi-card kpi-overdue">
+          <span class="kpi-label">Overdue Open/In-Progress</span>
+          <strong id="dash-overdue" class="kpi-value">0</strong>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">By Status</span>
+          <ul id="dash-status" class="stat-list"></ul>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">By Category</span>
+          <ul id="dash-category" class="stat-list"></ul>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">By Priority</span>
+          <ul id="dash-priority" class="stat-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
